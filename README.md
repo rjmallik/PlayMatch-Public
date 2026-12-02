@@ -28,7 +28,7 @@ Basketball, soccer, football, tennis, pickleball, table tennis, and volleyball.
 
 ## Privacy & support
 
-- [Privacy Policy](https://rjmallik.github.io/brickless-privacy.html)
+- [Privacy Policy](https://rjmallik.github.io/playmatch-privacy.html)
 - Contact & support: playmatchsupport@gmail.com
 
 ## Source code
