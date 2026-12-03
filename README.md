@@ -2,35 +2,37 @@
 
 **Find courts, games & players.**
 
-PlayMatch is the easiest way to play pickup sports. Find courts and fields near you, post a game, join one, and chat with your group.
+PlayMatch makes pickup sports easy. Find courts and fields near you, post a game or join one, and chat with the group before you play.
 
-## Download
+[Download on the App Store](https://apps.apple.com/us/app/play-match/id6836152488)
 
-[Download PlayMatch on the App Store](https://apps.apple.com/us/app/play-match/id6836152488)
+<p>
+  <img src="screenshots/1_map.jpg" width="250" alt="Map of nearby courts and fields">
+  <img src="screenshots/3_events.jpg" width="250" alt="Upcoming pickup games">
+  <img src="screenshots/5_chat.jpg" width="250" alt="Game group chat">
+</p>
 
-## Sports
+## Features
 
-Basketball, soccer, football, tennis, pickleball, table tennis, and volleyball.
+- **Map of courts and fields.** See nearby venues for every sport, with directions and what's already booked.
+- **Pickup games.** Post a game with a sport, place and time, or join one that's open.
+- **Chat.** Group chat for each game, plus direct messages.
+- **Friends.** Add friends and find players near you.
 
-## What you can do
+Sports: basketball, soccer, football, tennis, pickleball, table tennis and volleyball.
 
-- Find courts and fields near you on the map
-- Post a pickup game — pick the sport, place, day, and time
-- Join games posted by others and see who's playing
-- Chat with your group before and after the game
-- Add friends and find players near you
-- Book a time at indoor venues that offer bookings
+## Built with
 
-## Platforms
+- **iOS:** Swift and SwiftUI
+- **Android:** Kotlin and Jetpack Compose (coming soon)
+- **Backend:** Firebase Authentication and Cloud Firestore
+- **Map data:** OpenStreetMap
 
-- **iOS** — live now on the App Store
-- **Android** — coming soon
-
-## Privacy & support
+## Privacy and support
 
 - [Privacy Policy](https://rjmallik.github.io/playmatch-privacy.html)
-- Contact & support: playmatchsupport@gmail.com
+- Support: playmatchsupport@gmail.com
 
-## Source code
+The source code is private.
 
-The PlayMatch source code is private.
+Map data © OpenStreetMap contributors.
