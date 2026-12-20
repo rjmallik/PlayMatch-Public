@@ -17,7 +17,7 @@ PlayMatch makes pickup sports easy. Find courts and fields near you, post a game
 - **Map of courts and fields.** See nearby venues for every sport, with directions and what's already booked.
 - **Pickup games.** Post a game with a sport, place and time, or join one that's open.
 - **Chat.** Group chat for each game, plus direct messages.
-- **Friends.** Add friends and find players near you.
+- **Friends.** Add friends and message them.
 
 Sports: basketball, soccer, football, tennis, pickleball, table tennis and volleyball.
 
@@ -30,8 +30,11 @@ Sports: basketball, soccer, football, tennis, pickleball, table tennis and volle
 
 ## Privacy and support
 
-- [Privacy Policy](https://rjmallik.github.io/playmatch-privacy.html)
-- Support: playmatchsupport@gmail.com
+- Website: https://rjmallik.github.io/PlayMatch-Public/
+- [Support](https://rjmallik.github.io/playmatch-support/)
+- [Privacy Policy](https://rjmallik.github.io/playmatch-support/privacy.html)
+- [Terms of Use](https://rjmallik.github.io/playmatch-support/terms.html)
+- Support email: playmatchsupport@gmail.com
 
 The source code is private.
 
