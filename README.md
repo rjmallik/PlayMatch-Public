@@ -2,24 +2,41 @@
 
 **Find courts, games & players.**
 
-PlayMatch makes pickup sports easy. Find courts and fields near you, post a game or join one, and chat with the group before you play.
+Find a pickup game near you, or start your own. Basketball, soccer, football, tennis, pickleball, table tennis, volleyball, badminton, golf and running, all on one map.
 
 [Download on the App Store](https://apps.apple.com/us/app/play-match/id6836152488)
 
 <p>
-  <img src="screenshots/1_map.jpg" width="250" alt="Map of nearby courts and fields">
-  <img src="screenshots/3_events.jpg" width="250" alt="Upcoming pickup games">
-  <img src="screenshots/5_chat.jpg" width="250" alt="Game group chat">
+  <img src="screenshots/1_map.jpg" width="160" alt="Map of courts, fields and tracks around Seattle">
+  <img src="screenshots/2_venue.jpg" width="160" alt="A venue's details, booked times and recurring games">
+  <img src="screenshots/3_game.jpg" width="160" alt="A game with four teams">
+  <img src="screenshots/4_events.jpg" width="160" alt="List of upcoming games, including badminton, running and golf">
+  <img src="screenshots/5_chat.jpg" width="160" alt="A game's group chat">
 </p>
 
 ## Features
 
-- **Map of courts and fields.** See nearby venues for every sport, with directions and what's already booked.
-- **Pickup games.** Post a game with a sport, place and time, or join one that's open.
-- **Chat.** Group chat for each game, plus direct messages.
-- **Friends.** Add friends and message them.
+**Find a place to play**
 
-Sports: basketball, soccer, football, tennis, pickleball, table tennis and volleyball.
+- Courts, fields, gyms, golf courses and tracks around you
+- Lights, surface, indoor or outdoor, and directions
+- See what's on at each venue and join in
+
+**Run your game**
+
+- Post a game in a few taps, public or private
+- Up to 10 teams, or none
+- Daily or weekly recurring games, with fresh teams each time
+- Game full? Ask the host for a spot
+
+**Play with people you like**
+
+- A group chat for every game, plus direct and group messages
+- Add friends, and share any game in the app or by link
+- Star your favorite games and chats
+- A profile with your sports, positions and level
+
+Block or report anyone, and delete your account any time. Dark mode, miles or kilometers. Free, with no ads.
 
 ## Built with
 
