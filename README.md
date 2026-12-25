@@ -35,6 +35,8 @@ Find a pickup game near you, or start your own. Basketball, soccer, football, te
 - Add friends, and share any game in the app or by link
 - Star your favorite games and chats
 - A profile with your sports, positions and level
+- Photos, short videos and links on your profile, to show others your skills and abilities
+- Optional alerts for messages and requests
 
 Block or report anyone, and delete your account any time. Dark mode, miles or kilometers. Free, with no ads.
 
