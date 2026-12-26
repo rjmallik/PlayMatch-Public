@@ -20,7 +20,10 @@ Find a pickup game near you, or start your own. Basketball, soccer, football, te
 
 - Courts, fields, gyms, golf courses and tracks around you
 - Lights, surface, indoor or outdoor, and directions
+- Games near you, closest first
 - See what's on at each venue and join in
+- Reserved times for many public fields and courts in New York City and Chicago, from the cities' open data
+- Drop-in sports at community centres in Toronto and Edmonton
 
 **Run your game**
 
