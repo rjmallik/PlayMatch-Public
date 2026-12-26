@@ -8,9 +8,9 @@ Find a pickup game near you, or start your own. Basketball, soccer, football, te
 
 <p>
   <img src="screenshots/1_map.jpg" width="160" alt="Map of courts, fields and tracks around Seattle">
-  <img src="screenshots/2_venue.jpg" width="160" alt="A venue's details, booked times and recurring games">
-  <img src="screenshots/3_game.jpg" width="160" alt="A game with four teams">
-  <img src="screenshots/4_events.jpg" width="160" alt="List of upcoming games, including badminton, running and golf">
+  <img src="screenshots/2_events.jpg" width="160" alt="Games you joined and games nearby, with a Join button">
+  <img src="screenshots/3_venue.jpg" width="160" alt="A venue's details, booked times and recurring games">
+  <img src="screenshots/4_game.jpg" width="160" alt="A game with four teams">
   <img src="screenshots/5_chat.jpg" width="160" alt="A game's group chat">
 </p>
 
@@ -41,7 +41,7 @@ Find a pickup game near you, or start your own. Basketball, soccer, football, te
 - Photos, short videos and links on your profile, to show others your skills and abilities
 - Optional alerts for messages and requests
 
-Block or report anyone, and delete your account any time. Dark mode, miles or kilometers. Free, with no ads.
+Block or report anyone, and delete your account any time. Dark mode, miles or kilometers. Works on iPhone and iPad. Free, with no ads.
 
 ## Built with
 
